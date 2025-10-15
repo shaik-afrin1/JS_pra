@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><title>Promises</title></head>
+<body>
+<h2>Promises</h2>
+<script>
+let promise = new Promise((resolve,reject)=>{
+  let success = true
+  success ? resolve("Done!") : reject("Failed")
+})
+promise.then(msg=>document.write(msg)).catch(err=>document.write(err))
+</script>
+</body>
+</html>

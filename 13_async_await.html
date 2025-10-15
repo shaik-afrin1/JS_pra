@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><title>Async Await</title></head>
+<body>
+<h2>Async Await</h2>
+<script>
+async function load(){
+  let promise = new Promise(res=>setTimeout(()=>res("Loaded!"),1000))
+  let result = await promise
+  document.write(result)
+}
+load()
+</script>
+</body>
+</html>
